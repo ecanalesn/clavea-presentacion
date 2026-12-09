@@ -27,6 +27,7 @@ Cada función resuelve algo que yo necesitaba:
 - Al empezar la clase siguiente aparece arriba **lo que se vio el último día** y **todo lo pendiente**, sin tener que volver a escribirlo.
 - Si una tarea se toca pero aún no sale bien, **«Seguir repasando»** apunta el día sin repetirla: se ve cuántas veces se ha trabajado. Cuando por fin sale, se marca como hecha con ✓.
 - **Nada sale repetido**: si una página se vuelve a anotar otro día, en pendientes aparece una sola vez.
+- En la ficha de cada alumno/a, **las dos últimas clases siempre a la vista** y el resto del historial ordenado por meses.
 
 ### ⏱️ Temporizador de la clase
 - Avisa cuando quedan **10 y 3 minutos**, con sonido, vibración y notificación, también con la pantalla apagada.
@@ -41,6 +42,11 @@ Cada función resuelve algo que yo necesitaba:
 - Calcula cada mensualidad según las clases del mes (4 o 5), el mes de alta proporcional y la matrícula.
 - El día de cobro aparece quién paga y cuánto; se registra con un botón.
 - Resumen de lo cobrado y lo pendiente de cada mes.
+
+### 🎓 Una vista para cada alumno/a
+- Si quieres, cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desde su ficha.
+- Ve, sin poder cambiar nada, sus **tareas pendientes**, su **historial de clases**, sus **pagos** y sus **próximas clases**, con una pequeña leyenda que explica qué es PD y el número rodeado.
+- Nunca ve los datos de otros alumnos/as, y al finalizar su curso el acceso se elimina automáticamente.
 
 ### 💬 Recordatorios a las familias
 - Mensajes ya escritos con el día y la hora de la clase, listos para enviar por **WhatsApp** o **correo electrónico**.
