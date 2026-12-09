@@ -46,7 +46,7 @@ Cada función resuelve algo que yo necesitaba:
 ### 🎓 Una vista para cada alumno/a
 - Si quieres, cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desde su ficha.
 - Ve, sin poder cambiar nada, sus **tareas pendientes**, su **historial de clases**, sus **pagos** y sus **próximas clases**, con una pequeña leyenda que explica qué es PD y el número rodeado.
-- Puede añadir **sus clases y sus días de pago a su calendario del móvil**, con aviso antes de cada clase.
+- Puede añadir **sus clases y sus días de pago a su calendario del móvil**, con aviso una hora antes de cada clase (en Android, el aviso se activa desde Google Calendar).
 - Nunca ve los datos de otros alumnos/as, y al finalizar su curso el acceso se elimina automáticamente.
 
 ### 💬 Recordatorios a las familias
