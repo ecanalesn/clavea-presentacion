@@ -27,14 +27,15 @@ Cada función resuelve algo que yo necesitaba:
 - Al empezar la clase siguiente aparece arriba **lo que se vio el último día** y **todo lo pendiente**, sin tener que volver a escribirlo.
 - Si una tarea se toca pero aún no sale bien, **«Seguir repasando»** apunta el día sin repetirla: se ve cuántas veces se ha trabajado. Cuando por fin sale, se marca como hecha con ✓.
 - **Nada sale repetido**: si una página se vuelve a anotar otro día, en pendientes aparece una sola vez.
-- **Gráfica de progreso** (un botón en la ficha): tareas superadas y pendientes de cada mes, que también ve el alumno/a.
+- **Gráfica de progreso** («8 tareas superadas desde octubre · Ver progreso», en la ficha): tareas superadas y pendientes de cada mes, que también ve el alumno/a.
 - En la ficha de cada alumno/a, **la última clase siempre a la vista** y el resto del historial ordenado por meses.
 
 ### ⏱️ Temporizador de la clase
 - Avisa cuando quedan **10 y 3 minutos**, con sonido, vibración y notificación, también con la pantalla apagada.
 
 ### 📅 La semana de un vistazo
-- Las clases de cada día, el resto de la semana y un calendario del mes.
+- Las clases de cada día, el resto de la semana y un calendario del mes (el fin de semana ya se ve la semana siguiente).
+- Una **barra abajo** con cada sección y su nombre, cómoda de tocar con el pulgar.
 - **Festivos de tu ciudad** marcados en el calendario, y tus **días libres** propios en otro tono. La lista se puede cambiar (un asunto propio, un día de enfermedad…) y esos días no hay clase ni se cobran.
 - Cambios de una sola semana («esta semana viene el jueves») y clases anuladas, que no se cobran.
 - Las clases se pueden añadir al calendario del móvil.
@@ -46,10 +47,10 @@ Cada función resuelve algo que yo necesitaba:
 
 ### 🎓 Una vista para cada alumno/a
 - Si quieres, cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desde sus datos, en Alumnos/as.
-- Ve **las mismas pantallas que tú**, solo con lo suyo y en modo lectura: su semana y su calendario, sus **tareas pendientes**, su **historial de clases**, sus **pagos** y sus **próximas clases**, con una pequeña leyenda que explica qué es PD y el número rodeado.
+- Ve **las mismas pantallas que tú**, solo con lo suyo y en modo lectura: su semana y su calendario, sus **tareas pendientes**, su **historial de clases**, sus **pagos** y sus **próximas clases**, con una pequeña leyenda que explica qué es PD y el número rodeado. Al entrar, un resumen: **su próxima clase, sus tareas pendientes y su próximo pago**.
 - Lo único que puede cambiar son **sus datos personales**, **su correo y su contraseña**.
 - Puede añadir **sus clases y sus días de pago a su calendario del móvil**, con aviso una hora antes de cada clase (en Android, el aviso se activa desde Google Calendar).
-- Nunca ve los datos de otros alumnos/as, y al finalizar su curso el acceso se elimina automáticamente.
+- Nunca ve los datos de otros alumnos/as ni el motivo de tus días libres (solo «Sin clase»), y al finalizar su curso el acceso se elimina automáticamente.
 
 ### 💬 Recordatorios a las familias
 - Mensajes ya escritos con el día y la hora de la clase, listos para enviar por **WhatsApp** o **correo electrónico**.
