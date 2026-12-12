@@ -50,7 +50,7 @@ Cada función resuelve algo que yo necesitaba:
 - Ve **las mismas pantallas que tú**, solo con lo suyo y en modo lectura: su semana y su calendario, sus **tareas pendientes**, su **historial de clases**, sus **pagos** y sus **próximas clases**, con una pequeña leyenda que explica qué es PD y el número rodeado. Al entrar, un resumen: **su próxima clase, sus tareas pendientes y su próximo pago**.
 - Lo único que puede cambiar son **sus datos personales**, **su correo y su contraseña**.
 - Puede añadir **sus clases y sus días de pago a su calendario del móvil**, con aviso una hora antes de cada clase (en Android, el aviso se activa desde Google Calendar).
-- Nunca ve los datos de otros alumnos/as ni el motivo de tus días libres (solo «Sin clase»), y al finalizar su curso el acceso se elimina automáticamente.
+- Nunca ve los datos de otros alumnos/as ni el motivo de tus días libres (solo «No hay clase»), y al finalizar su curso el acceso se elimina automáticamente.
 
 ### 💬 Recordatorios a las familias
 - Mensajes ya escritos con el día y la hora de la clase, listos para enviar por **WhatsApp** o **correo electrónico**.
