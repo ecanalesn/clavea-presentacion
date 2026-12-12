@@ -52,6 +52,12 @@ Cada función resuelve algo que yo necesitaba:
 - Puede añadir **sus clases y sus días de pago a su calendario del móvil**, con aviso una hora antes de cada clase (en Android, el aviso se activa desde Google Calendar).
 - Nunca ve los datos de otros alumnos/as ni el motivo de tus días libres (solo «No hay clase»), y al finalizar su curso el acceso se elimina automáticamente.
 
+<p align="center">
+  <img src="capturas/07-alumno-inicio.png" width="240" alt="Vista del alumno: su próxima clase, sus tareas y su próximo pago">
+  <img src="capturas/08-alumno-tareas.png" width="240" alt="Vista del alumno: sus tareas pendientes y su historial">
+  <img src="capturas/09-alumno-pagos.png" width="240" alt="Vista del alumno: su próximo pago y los de cada mes">
+</p>
+
 ### 💬 Recordatorios a las familias
 - Mensajes ya escritos con el día y la hora de la clase, listos para enviar por **WhatsApp** o **correo electrónico**.
 - Un aviso el día antes para enviarlos todos de una vez.
