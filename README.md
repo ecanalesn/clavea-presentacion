@@ -34,7 +34,7 @@ Cada función resuelve algo que yo necesitaba:
 
 ### 📅 La semana de un vistazo
 - Las clases de cada día, el resto de la semana y un calendario del mes.
-- **Festivos de tu ciudad** marcados en el calendario, y tus **días libres** propios en otro tono.
+- **Festivos de tu ciudad** marcados en el calendario, y tus **días libres** propios en otro tono. La lista se puede cambiar (un asunto propio, un día de enfermedad…) y esos días no hay clase ni se cobran.
 - Cambios de una sola semana («esta semana viene el jueves») y clases anuladas, que no se cobran.
 - Las clases se pueden añadir al calendario del móvil.
 
