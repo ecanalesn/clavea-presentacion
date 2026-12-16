@@ -49,6 +49,7 @@ Cada función resuelve algo que yo necesitaba:
 ### 🎓 Una vista para cada alumno/a
 - Si quieres, cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desde sus datos, en Alumnos/as.
 - Ve **las mismas pantallas que tú**, solo con lo suyo y en modo lectura: su semana y su calendario, sus **tareas pendientes**, su **historial de clases**, sus **pagos** y sus **próximas clases**, con una pequeña leyenda que explica qué es PD y el número rodeado. Al entrar, un resumen: **su próxima clase, sus tareas pendientes y su próximo pago**.
+- **Su material en un solo sitio**: lo que se le entregó con la matrícula, su carpeta de Google Drive y los cursos del campus (Moodle) a los que tiene acceso.
 - Lo único que puede cambiar son **sus datos personales**, **su correo y su contraseña**.
 - Puede añadir **sus clases y sus días de pago a su calendario del móvil**, con aviso una hora antes de cada clase (en Android, el aviso se activa desde Google Calendar).
 - Para enseñársela a una familia antes de darle acceso, **«Ver como una familia (prueba)»** la abre con una alumna ficticia, sin guardar nada.
