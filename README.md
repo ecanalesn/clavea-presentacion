@@ -91,10 +91,10 @@ Cada función resuelve algo que yo necesitaba:
 Funciona en **Android y iPhone** sin pasar por la tienda de apps: se abre en el navegador y se añade a la pantalla de inicio. También se usa en tablet y ordenador.
 
 ## 🎨 Adaptable a tu academia
-Clavea nació para una academia de música, pero las anotaciones, el temporizador y los pagos sirven para cualquier materia. Se adapta a cada academia: **tipos de clase, colores, logo y textos de los mensajes**.
+Clavea nació en un aula de música, pero las anotaciones, el temporizador y los pagos sirven para cualquier materia. Se adapta a cada academia: **tipos de clase, colores, logo y textos de los mensajes**.
 
 ## ✅ Ya funciona en una academia real
-Clavea se usa a diario en [Tu Aula Musical](https://tuaulamusical.com), academia de música: clases, anotaciones, cobros y recordatorios de todo su alumnado.
+Clavea se usa a diario en [Tu Aula Musical](https://tuaulamusical.com), aula de música: clases, anotaciones, cobros y recordatorios de todo su alumnado.
 
 ## 📩 Contacto
 ¿Te interesa para tu academia o centro de formación? Escríbeme a **[estefania.canalesn@gmail.com](mailto:estefania.canalesn@gmail.com)**.
