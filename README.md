@@ -35,6 +35,7 @@ Cada función resuelve algo que yo necesitaba:
 - Avisa cuando quedan **10 y 3 minutos**, con sonido, vibración y notificación, también con la pantalla apagada.
 
 ### 📅 La semana de un vistazo
+- Al abrir la app, un **resumen**: la próxima clase, cómo va la mensualidad del mes y las **clases sin anotar** (lo que más se olvida), cada una con un toque para ir a ese día. En el calendario, las clases pasadas sin nada apuntado llevan la etiqueta «Sin anotar».
 - Las clases de cada día, el resto de la semana y un calendario del mes (el fin de semana ya se ve la semana siguiente).
 - Una **barra abajo** con cada sección y su nombre, cómoda de tocar con el pulgar.
 - **Festivos de tu ciudad** marcados en el calendario, y tus **días libres** propios en otro tono. La lista se puede cambiar (un asunto propio, un día de enfermedad…) y esos días no hay clase ni se cobran.
@@ -44,15 +45,18 @@ Cada función resuelve algo que yo necesitaba:
 ### 💶 Pagos sin cuentas a mano
 - Calcula cada mensualidad según las clases del mes (4 o 5), el mes de alta proporcional y la matrícula.
 - El día de cobro aparece quién paga y cuánto; se registra con un botón.
-- Resumen de lo cobrado y lo pendiente de cada mes.
+- Resumen de lo cobrado y lo pendiente de cada mes, con **los pagos pendientes arriba**.
+- Si cambia la mensualidad, se aplica desde el mes siguiente: los meses anteriores conservan la suya.
 
 ### 🎓 Una vista para cada alumno/a
 - Si quieres, cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desde sus datos, en Alumnos/as.
+- Si hay un padre o una madre que paga, **el saludo es para él o ella**, con el nombre del alumno/a debajo; los textos de tareas y pagos están en neutro, porque la app la usan los dos en casa.
 - Ve **las mismas pantallas que tú**, solo con lo suyo y en modo lectura: su semana y su calendario, sus **tareas pendientes**, su **historial de clases**, sus **pagos** y sus **próximas clases**, con una pequeña leyenda que explica qué es PD y el número rodeado. Al entrar, un resumen: **su próxima clase, sus tareas pendientes y su próximo pago**.
 - La primera vez que entra, una **pequeña guía de bienvenida** le explica cómo funciona (y la tiene siempre en Ajustes).
 - **Su material en un solo sitio**: lo que se le entregó con la matrícula, su carpeta de Google Drive y los cursos del campus (Moodle) a los que tiene acceso.
 - Lo único que puede cambiar son **sus datos personales**, **su correo y su contraseña**.
-- Puede añadir **sus clases y sus días de pago a su calendario del móvil**, con aviso una hora antes de cada clase (en Android, el aviso se activa desde Google Calendar).
+- **Avisos en su móvil**: una notificación un día antes de cada clase y otra una hora antes («Clase de Piano de Natalia · Mañana a las 17:30»). Si la clase está cambiada, lo dice («Cambiada a mañana a las 17:30»), y el día de pago lleva lo que toca pagar. Si cambias una clase, su aviso cambia solo, aunque no abra la app.
+- También puede añadir **sus clases y sus días de pago a su calendario del móvil**.
 - Para enseñársela a una familia antes de darle acceso, **«Ver como una familia (prueba)»** la abre con una alumna ficticia, sin guardar nada.
 - Nunca ve los datos de otros alumnos/as ni el motivo de tus días libres (solo «No hay clase»), y al finalizar su curso el acceso se elimina automáticamente.
 
@@ -64,7 +68,8 @@ Cada función resuelve algo que yo necesitaba:
 
 ### 💬 Recordatorios a las familias
 - Mensajes ya escritos con el día y la hora de la clase, listos para enviar por **WhatsApp** o **correo electrónico**.
-- Un aviso el día antes para enviarlos todos de una vez.
+- Si la clase de esa semana es en otro día u hora, el mensaje lo avisa: «Esta semana la clase cambia: nos vemos el miércoles a las 17:30».
+- Avisos para ti: **26 horas antes** de la primera clase del día, para enviar todos los recordatorios de una vez, y **1 hora antes**, con el horario del día y quién paga ese día.
 
 <p align="center">
   <img src="capturas/04-pagos.png" width="240" alt="Pagos del mes: cobrado y pendiente">
