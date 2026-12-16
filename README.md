@@ -58,6 +58,9 @@ Cada función resuelve algo que yo necesitaba:
 - **Avisos en su móvil**: una notificación un día antes de cada clase y otra una hora antes («Clase de Piano de Natalia · Mañana a las 17:30»). Si la clase está cambiada, lo dice («Cambiada a mañana a las 17:30»), y el día de pago lleva lo que toca pagar. Si cambias una clase, su aviso cambia solo, aunque no abra la app.
 - También puede añadir **sus clases y sus días de pago a su calendario del móvil**.
 - Para enseñársela a una familia antes de darle acceso, **«Ver como una familia (prueba)»** la abre con una alumna ficticia, sin guardar nada.
+
+> 👀 **Pruébala tú mismo/a**: [clavea.tuaulamusical.com/?prueba](https://clavea.tuaulamusical.com/?prueba) abre la vista de una familia con la alumna ficticia de ejemplo, sin cuenta y sin guardar nada.
+
 - Nunca ve los datos de otros alumnos/as ni el motivo de tus días libres (solo «No hay clase»), y al finalizar su curso el acceso se elimina automáticamente.
 
 <p align="center">
