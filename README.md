@@ -26,6 +26,7 @@ Cada función resuelve algo que yo necesitaba:
 - Con un toque se **rodea el número** que ha salido regular y se marca **PD** lo que queda para el próximo día.
 - Al empezar la clase siguiente aparece arriba **lo que se vio el último día** y **todo lo pendiente**, sin tener que volver a escribirlo.
 - Si una tarea se toca pero aún no sale bien, **«Seguir repasando»** apunta el día sin repetirla: se ve cuántas veces se ha trabajado. Cuando por fin sale, se marca como hecha con ✓.
+- **Cada número por separado**: de «pg 18, 19, 20 y 21» se pueden dar por superadas la 18 y la 20 y dejar la 19 y la 21 pendientes.
 - **Nada sale repetido**: si una página se vuelve a anotar otro día, en pendientes aparece una sola vez.
 - **Gráfica de progreso** («8 tareas superadas desde octubre · Ver progreso», en la ficha): tareas superadas y pendientes de cada mes, que también ve el alumno/a.
 - En la ficha de cada alumno/a, **la última clase siempre a la vista** y el resto del historial ordenado por meses.
