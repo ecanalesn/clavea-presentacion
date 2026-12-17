@@ -57,7 +57,7 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 - **Avisos para ti**: 26 horas antes de la primera clase del día, para enviar todos los recordatorios de una vez, y 1 hora antes, con el horario del día y quién paga ese día.
 
 ### 👥 Alumnos/as
-- La lista de todo el alumnado, con quién tiene acceso a la app (y «Invitar» a quien aún no lo tiene) y qué familias tienen los avisos activados («Avisos ✓»): a esas no hace falta mandarles el recordatorio por WhatsApp.
+- La lista de todo el alumnado, con quién tiene acceso a la app (y «Invitar» a quien aún no lo tiene) y si tienen los avisos activados («Avisos ✓» o «Avisos sin activar»): a quien los tiene no hace falta mandarle el recordatorio por WhatsApp.
 - **El material de cada uno**: lo que se le entregó con la matrícula, su carpeta de Google Drive y los cursos del campus (Moodle) a los que tiene acceso.
 - «Finalizar curso» para quien deja las clases: pasa a antiguos alumnos/as con todo su historial.
 
@@ -68,7 +68,7 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 </p>
 
 ## 👨‍👩‍👧 Vista de las familias
-Cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desde sus datos, en Alumnos/as, y la app te prepara el mensaje con los datos para entrar. Ve las mismas pantallas que tú, **solo con lo suyo y en modo lectura**.
+Cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desde sus datos, en Alumnos/as, y la app te prepara el mensaje con los datos para entrar, cómo instalarla y cómo activar los avisos. Ve las mismas pantallas que tú, **solo con lo suyo y en modo lectura**.
 
 - **Inicio**: un resumen con la próxima clase, las tareas pendientes, el próximo pago y el material (la carpeta de Google Drive y, si tiene acceso, el campus). Debajo, su semana y su calendario.
 - **Tareas**: lo que hay que trabajar para la próxima clase, con una pequeña leyenda (PD, número rodeado, superado…), el historial de clases y la gráfica de progreso.
@@ -95,7 +95,7 @@ Cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desd
 - **Nunca se borra nada**: lo eliminado se puede recuperar.
 
 ## 📱 Se instala en cualquier móvil
-Funciona en **Android y iPhone** sin pasar por la tienda de apps: se abre en el navegador y se añade a la pantalla de inicio. También se puede utilizar en tablet y ordenador.
+Funciona en **Android y iPhone** sin pasar por la tienda de apps: se abre en el navegador y se instala desde ahí (en Android, Chrome → ⋮ → «Instalar y crear acceso directo»; en iPhone, Safari → Compartir → «Añadir a pantalla de inicio»). También se puede utilizar en tablet y ordenador.
 
 ## 🎨 Adaptable a tu academia
 Clavea nació en un aula de música, pero las anotaciones, el temporizador y los pagos sirven para cualquier materia. Se adapta a cada academia: **tipos de clase, colores, logo y textos de los mensajes**.
