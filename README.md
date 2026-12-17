@@ -57,7 +57,7 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 - **Avisos para ti**: 26 horas antes de la primera clase del día, para enviar todos los recordatorios de una vez, y 1 hora antes, con el horario del día y quién paga ese día.
 
 ### 👥 Alumnos/as
-- La lista de todo el alumnado, con quién tiene acceso a la app (y «Invitar» a quien aún no lo tiene).
+- La lista de todo el alumnado, con quién tiene acceso a la app (y «Invitar» a quien aún no lo tiene) y qué familias tienen los avisos activados («Avisos ✓»): a esas no hace falta mandarles el recordatorio por WhatsApp.
 - **El material de cada uno**: lo que se le entregó con la matrícula, su carpeta de Google Drive y los cursos del campus (Moodle) a los que tiene acceso.
 - «Finalizar curso» para quien deja las clases: pasa a antiguos alumnos/as con todo su historial.
 
@@ -72,7 +72,7 @@ Si quieres, cada alumno/a (o su familia) tiene **su propia cuenta**: la creas t�
 
 - **Inicio**: un resumen con la próxima clase, las tareas pendientes, el próximo pago y el material (la carpeta de Google Drive y, si tiene acceso, el campus). Debajo, su semana y su calendario.
 - **Tareas**: lo que hay que trabajar para la próxima clase, con una pequeña leyenda (PD, número rodeado, superado…), el historial de clases y la gráfica de progreso.
-- **Pagos**: cuándo y cuánto se paga, lo ya pagado de cada mes y el material entregado con la matrícula; con un botón, las clases y los días de pago se añaden al calendario del móvil.
+- **Pagos**: cuándo y cuánto se paga, lo ya pagado de cada mes y el material entregado con la matrícula.
 - **Avisos en el móvil**: una notificación un día antes de cada clase y otra una hora antes («Clase de Piano de Natalia · Mañana a las 17:30»). Si la clase está cambiada, lo dice («Cambiada a mañana a las 17:30»), y el día de pago lleva lo que toca pagar. Si cambias una clase, su aviso cambia solo, aunque no abra la app.
 - **Pensada para los dos que la usan en casa**: si paga el padre o la madre, el saludo es para él o ella, con el nombre del alumno/a debajo; los textos de tareas y pagos están en neutro.
 - La primera vez que entra, una **pequeña guía de bienvenida** explica cómo funciona (y está siempre en Ajustes).
