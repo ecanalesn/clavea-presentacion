@@ -30,7 +30,7 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 - **Festivos de tu ciudad** marcados en el calendario, y tus **días libres** propios en otro tono. La lista se puede cambiar (un asunto propio, un día de enfermedad…) y esos días no hay clase ni se cobran.
 - Cambios de una sola semana («esta semana viene el jueves») y clases anuladas, que no se cobran.
 - Las clases y los días de cobro se pueden añadir al calendario del móvil.
-- Una **barra abajo** con cada sección y su nombre: Inicio, Recordatorios, Alumnos, Pagos y Ajustes.
+- Una **barra abajo** con cada sección y su nombre: Inicio, Recordatorios, Alumnos, Cobros y Ajustes.
 
 ### 📝 Las anotaciones de cada clase, como en la libreta
 - Se apuntan las piezas, páginas y ejercicios trabajados.
@@ -45,7 +45,7 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 ### ⏱️ Temporizador de la clase
 - Avisa cuando quedan **10 y 3 minutos**, con sonido, vibración y notificación, también con la pantalla apagada.
 
-### 💶 Pagos sin cuentas a mano
+### 💶 Cobros sin cuentas a mano
 - Calcula cada mensualidad según las clases del mes (4 o 5), el mes de alta proporcional y la matrícula.
 - El día de cobro aparece quién paga y cuánto; se registra con un botón.
 - Resumen de lo cobrado y lo pendiente de cada mes, con **los pagos pendientes arriba**.
@@ -64,7 +64,7 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 <p align="center">
   <img src="capturas/06-recordatorios.png" width="240" alt="Recordatorios por WhatsApp y correo">
   <img src="capturas/05-alumnos.png" width="240" alt="Registro de alumnos">
-  <img src="capturas/04-pagos.png" width="240" alt="Pagos del mes: cobrado y pendiente">
+  <img src="capturas/04-pagos.png" width="240" alt="Cobros del mes: cobrado y pendiente">
 </p>
 
 ## 👨‍👩‍👧 Vista de las familias
