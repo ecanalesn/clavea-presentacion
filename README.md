@@ -62,9 +62,9 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 - «Finalizar curso» para quien deja las clases: pasa a antiguos alumnos/as con todo su historial.
 
 <p align="center">
-  <img src="capturas/04-pagos.png" width="240" alt="Pagos del mes: cobrado y pendiente">
   <img src="capturas/06-recordatorios.png" width="240" alt="Recordatorios por WhatsApp y correo">
   <img src="capturas/05-alumnos.png" width="240" alt="Registro de alumnos">
+  <img src="capturas/04-pagos.png" width="240" alt="Pagos del mes: cobrado y pendiente">
 </p>
 
 ## 👨‍👩‍👧 Vista de las familias
