@@ -68,7 +68,7 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 </p>
 
 ## 👨‍👩‍👧 Vista de las familias
-Si quieres, cada alumno/a (o su familia) tiene **su propia cuenta**: la creas tú desde sus datos, en Alumnos/as, y la app te prepara el mensaje con los datos para entrar. Ve las mismas pantallas que tú, **solo con lo suyo y en modo lectura**.
+Cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desde sus datos, en Alumnos/as, y la app te prepara el mensaje con los datos para entrar. Ve las mismas pantallas que tú, **solo con lo suyo y en modo lectura**.
 
 - **Inicio**: un resumen con la próxima clase, las tareas pendientes, el próximo pago y el material (la carpeta de Google Drive y, si tiene acceso, el campus). Debajo, su semana y su calendario.
 - **Tareas**: lo que hay que trabajar para la próxima clase, con una pequeña leyenda (PD, número rodeado, superado…), el historial de clases y la gráfica de progreso.
@@ -95,7 +95,7 @@ Si quieres, cada alumno/a (o su familia) tiene **su propia cuenta**: la creas t�
 - **Nunca se borra nada**: lo eliminado se puede recuperar.
 
 ## 📱 Se instala en cualquier móvil
-Funciona en **Android y iPhone** sin pasar por la tienda de apps: se abre en el navegador y se añade a la pantalla de inicio. También se usa en tablet y ordenador.
+Funciona en **Android y iPhone** sin pasar por la tienda de apps: se abre en el navegador y se añade a la pantalla de inicio. También se puede utilizar en tablet y ordenador.
 
 ## 🎨 Adaptable a tu academia
 Clavea nació en un aula de música, pero las anotaciones, el temporizador y los pagos sirven para cualquier materia. Se adapta a cada academia: **tipos de clase, colores, logo y textos de los mensajes**.
