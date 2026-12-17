@@ -11,7 +11,7 @@ Clavea es una app para el móvil pensada para profesores/as de clases particular
   <img src="capturas/02-ficha.png" width="240" alt="Ficha de un alumno con su historial">
 </p>
 
-## 👩‍🏫 Creada por y para profesores
+## Creada por y para profesores
 Soy profesora y he creado Clavea a partir de mi día a día en clase. No es un programa pensado desde una oficina: nace de la libreta llena de anotaciones, de las cuentas de cada fin de mes y de los mensajes a las familias que cualquier profesor conoce bien.
 
 Cada función resuelve algo que yo necesitaba:
@@ -19,10 +19,10 @@ Cada función resuelve algo que yo necesitaba:
 - **Saber quién paga y cuánto** cada mes, sin hacer cuentas a mano.
 - **No olvidar ningún aviso** a las familias.
 
-## ✨ Qué hace
+## Qué hace
 Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la de **cada familia** (o alumno/a), que solo consulta lo suyo.
 
-## 🧑‍🏫 Vista del profesor/a
+## 👩‍🏫 Vista del profesor/a
 
 ### 📅 Inicio: el día y la semana de un vistazo
 - Arriba, un **resumen**: la próxima clase, cómo va la mensualidad del mes y las **clases sin anotar** (lo que más se olvida), cada una con un toque para ir a ese día. En el calendario, las clases pasadas sin nada apuntado llevan la etiqueta «Sin anotar».
