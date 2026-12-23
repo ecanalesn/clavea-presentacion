@@ -25,10 +25,14 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 ## 👩‍🏫 Vista del profesor/a
 
 ### 📅 Inicio: el día y la semana de un vistazo
-- Arriba, un **resumen**: la próxima clase, cómo va la mensualidad del mes y las **clases sin anotar** (lo que más se olvida), cada una con un toque para ir a ese día. En el calendario, las clases pasadas sin nada apuntado llevan la etiqueta «Sin anotar».
-- Las clases de cada día, el resto de la semana y un calendario del mes (el fin de semana ya se ve la semana siguiente).
+- Arriba, un **resumen**: la próxima clase y cómo van los cobros del mes.
+- **Semana o lista**, a tu gusto: la semana con las clases de cada día y un calendario del mes (el fin de semana ya se ve la semana siguiente), o **todas las próximas clases en una lista**, día a día, con las cambiadas, las recuperaciones y las anuladas tachadas.
 - **Festivos de tu ciudad** marcados en el calendario, y tus **días libres** propios en otro tono. La lista se puede cambiar (un asunto propio, un día de enfermedad…) y esos días no hay clase ni se cobran.
-- Cambios de una sola semana («esta semana viene el jueves») y clases anuladas, que no se cobran.
+- Cambios de una sola semana («esta semana viene el jueves»).
+- **Clases anuladas, según quién y por qué**:
+  - Si la anulas **tú**, no se cobra.
+  - Si la anula **el alumno/a**, se cobra y tiene **2 semanas para recuperarla**: queda en «Clases por recuperar» con su fecha límite, y con «Elegir día» se le pone la recuperación.
+  - Si avisa con tiempo de que **no estará (vacaciones)**, no se cobra ni se recupera, y se anulan de una vez todas las semanas que falte.
 - Las clases y los días de cobro se pueden añadir al calendario del móvil.
 - Una **barra abajo** con cada sección y su nombre: Inicio, Recordatorios, Alumnos, Cobros y Ajustes.
 
@@ -36,7 +40,7 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 - Se apuntan las piezas, páginas y ejercicios trabajados.
 - Con un toque se **rodea el número** que ha salido regular y se marca **PD** lo que queda para el próximo día.
 - Al empezar la clase siguiente aparece arriba **lo que se vio el último día** y **todo lo pendiente**, sin tener que volver a escribirlo.
-- Si una tarea se toca pero aún no sale bien, **«Seguir repasando»** apunta el día sin repetirla: se ve cuántas veces se ha trabajado. Cuando por fin sale, se marca como hecha con ✓.
+- Si una tarea se toca pero aún no sale bien, el botón **SR** («seguir repasando»), al lado del ✓, apunta el día sin repetirla: se ve cuántas veces se ha trabajado. Cuando por fin sale, se marca como hecha con ✓.
 - **Cada número por separado**: de «pg 18, 19, 20 y 21» se pueden dar por superadas la 18 y la 20 y dejar la 19 y la 21 pendientes.
 - **Nada sale repetido**: si una página se vuelve a anotar otro día, en pendientes aparece una sola vez.
 - **Gráfica de progreso** en la ficha: partituras y fichas superadas cada mes.
@@ -54,11 +58,11 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 ### 💬 Recordatorios a las familias
 - Mensajes ya escritos con el día y la hora de la clase, listos para enviar por **WhatsApp** o **correo electrónico**.
 - Si la clase de esa semana es en otro día u hora, el mensaje lo avisa: «Esta semana la clase cambia: nos vemos el miércoles a las 17:30».
-- **Avisos para ti**: 26 horas antes de la primera clase del día, para enviar todos los recordatorios de una vez, y 1 hora antes, con el horario del día y quién paga ese día.
+- **Avisos para ti**: el día antes, para enviar todos los recordatorios de una vez, y un rato antes de la primera clase, con el horario del día y quién paga ese día. **Tú eliges a qué hora llega cada aviso**, también los de las familias.
 
 ### 👥 Alumnos/as
-- La lista de todo el alumnado, con quién tiene acceso a la app (y «Invitar» a quien aún no lo tiene) y si tienen los avisos activados («Avisos ✓» o «Avisos sin activar»): a quien los tiene no hace falta mandarle el recordatorio por WhatsApp.
-- **El material de cada uno**: lo que se le entregó con la matrícula, su carpeta de Google Drive y los cursos del campus (Moodle) a los que tiene acceso.
+- La lista de todo el alumnado, con sus accesos de un vistazo: «Acceso a la App ✓ · Avisos ✓ · Acceso a Moodle ✗» (y «Invitar» a quien aún no tiene la app). A quien tiene los avisos activados no hace falta mandarle el recordatorio por WhatsApp.
+- **El material de cada uno**: lo que se le entregó con la matrícula, su carpeta de Google Drive y los cursos del campus (Moodle) a los que tiene acceso. Al subir algo a su carpeta, con un botón le llega el aviso de que hay material nuevo.
 - «Finalizar curso» para quien deja las clases: pasa a antiguos alumnos/as con todo su historial.
 
 <p align="center">
@@ -73,7 +77,9 @@ Cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desd
 - **Inicio**: un resumen con la próxima clase, las tareas pendientes, el próximo pago y el material (la carpeta de Google Drive y, si tiene acceso, el campus). Debajo, su semana y su calendario.
 - **Tareas**: lo que hay que trabajar para la próxima clase, con una pequeña leyenda (PD, número rodeado, superado…), el historial de clases y la gráfica de progreso.
 - **Pagos**: cuándo y cuánto se paga, lo ya pagado de cada mes y el material entregado con la matrícula.
-- **Avisos en el móvil**: una notificación un día antes de cada clase y otra una hora antes («Clase de Piano de Natalia · Mañana a las 17:30»). Si la clase está cambiada, lo dice («Cambiada a mañana a las 17:30»), y el día de pago lleva lo que toca pagar. Si cambias una clase, su aviso cambia solo, aunque no abra la app.
+- **Avisos en el móvil**: una notificación un día antes de cada clase y otra 2 horas antes («Clase de Piano de Natalia · Mañana a las 17:30»). Si la clase está cambiada, lo dice («Cambiada a mañana a las 17:30»), y el día de pago lleva lo que toca pagar. Si cambias una clase, su aviso cambia solo, aunque no abra la app.
+- **Al terminar la clase**, otro aviso: «Ha terminado la clase de Natalia. Ya puedes ver las nuevas tareas» (y, si has subido algo a su carpeta, «…y el material nuevo en Drive»).
+- **Las clases anuladas** le salen tachadas, con su motivo (por ejemplo, «Anulada por vacaciones»), y las que tiene para recuperar, con su fecha límite.
 - **Pensada para los dos que la usan en casa**: si paga el padre o la madre, el saludo es para él o ella, con el nombre del alumno/a debajo; los textos de tareas y pagos están en neutro.
 - La primera vez que entra, una **pequeña guía de bienvenida** explica cómo funciona (y está siempre en Ajustes).
 - Lo único que puede cambiar son **los datos personales**, **el correo y la contraseña**.
