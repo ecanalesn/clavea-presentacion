@@ -3,12 +3,12 @@
 <p align="center"><strong>La agenda de clases que sustituye a la libreta del profesor/a.</strong><br>
 Aplicación creada por una profesora, por y para profesores.</p>
 
-Clavea es una app para el móvil pensada para profesores/as de clases particulares y academias. En una sola pantalla lleva lo que antes iba en la libreta, el calendario y la hoja de pagos: lo que se trabaja en cada clase, lo que queda pendiente para el próximo día, el temporizador de la clase, los recordatorios a las familias y los cobros de cada mes.
+Clavea es una app para el móvil pensada para profesores/as de clases particulares y academias. En una sola pantalla lleva lo que antes iba en la libreta, el calendario y la hoja de pagos: lo que se trabaja en cada clase, lo que queda pendiente para el próximo día, el temporizador de la clase, los recordatorios a las familias y los cobros de cada mes. Y **avisa en el móvil**: a ti, antes de las clases, y a cada familia, antes de su clase y al terminarla, con las nuevas tareas.
 
 <p align="center">
   <img src="capturas/01-inicio.png" width="240" alt="Inicio: pagos de hoy y la semana con las clases">
   <img src="capturas/03-clase.png" width="240" alt="Clase: lo de la clase anterior y las anotaciones de hoy">
-  <img src="capturas/02-ficha.png" width="240" alt="Ficha de un alumno con su historial">
+  <img src="capturas/07-alumno-inicio.png" width="240" alt="Vista de la familia: próxima clase, tareas, próximo pago y acceso a su carpeta de Drive y al campus">
 </p>
 
 ## Creada por y para profesores
@@ -36,6 +36,10 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 - Las clases y los días de cobro se pueden añadir al calendario del móvil.
 - Una **barra abajo** con cada sección y su nombre: Inicio, Recordatorios, Alumnos, Cobros y Ajustes.
 
+<p align="center">
+  <img src="capturas/10-lista.png" width="240" alt="Inicio en lista: las próximas clases día a día, las anuladas tachadas, y las clases por recuperar">
+</p>
+
 ### 📝 Las anotaciones de cada clase, como en la libreta
 - Se apuntan las piezas, páginas y ejercicios trabajados.
 - Con un toque se **rodea el número** que ha salido regular y se marca **PD** lo que queda para el próximo día.
@@ -45,6 +49,10 @@ Clavea tiene **dos vistas**: la del **profesor/a**, que lo gestiona todo, y la d
 - **Nada sale repetido**: si una página se vuelve a anotar otro día, en pendientes aparece una sola vez.
 - **Gráfica de progreso** en la ficha: partituras y fichas superadas cada mes.
 - En la ficha de cada alumno/a, **la última clase siempre a la vista** y el resto del historial ordenado por meses.
+
+<p align="center">
+  <img src="capturas/02-ficha.png" width="240" alt="Ficha de un alumno/a: tareas pendientes y su progreso">
+</p>
 
 ### ⏱️ Temporizador de la clase
 - Avisa cuando quedan **10 y 3 minutos**, con sonido, vibración y notificación, también con la pantalla apagada.
@@ -86,9 +94,10 @@ Cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desd
 - **Privacidad**: nunca ve los datos de otros alumnos/as ni el motivo de tus días libres (solo «No hay clase»), y al finalizar su curso el acceso se elimina automáticamente.
 
 <p align="center">
-  <img src="capturas/07-alumno-inicio.png" width="240" alt="Vista de la familia: próxima clase, tareas, próximo pago y material">
-  <img src="capturas/08-alumno-tareas.png" width="240" alt="Vista de la familia: tareas pendientes e historial">
-  <img src="capturas/09-alumno-pagos.png" width="240" alt="Vista de la familia: próximo pago y los de cada mes">
+  <img src="capturas/12-aviso.png" width="190" alt="Aviso en el móvil al terminar la clase: ya puedes ver las nuevas tareas y el material nuevo en Drive">
+  <img src="capturas/08-alumno-tareas.png" width="190" alt="Vista de la familia: tareas pendientes e historial">
+  <img src="capturas/11-progreso.png" width="190" alt="Gráfica de progreso: tareas superadas y pendientes cada mes">
+  <img src="capturas/09-alumno-pagos.png" width="190" alt="Vista de la familia: próximo pago y los de cada mes">
 </p>
 
 > 👀 **Pruébala tú mismo/a**: [clavea.tuaulamusical.com/?prueba](https://clavea.tuaulamusical.com/?prueba) abre la vista de una familia con una alumna ficticia, sin cuenta y sin guardar nada. Desde la app, «Ver como una familia (prueba)» abre lo mismo para enseñársela a una familia antes de darle acceso.
