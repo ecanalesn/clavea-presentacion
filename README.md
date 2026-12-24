@@ -86,7 +86,7 @@ Cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desd
 - **Tareas**: lo que hay que trabajar para la próxima clase, con una pequeña leyenda (PD, número rodeado, superado…), el historial de clases y la gráfica de progreso.
 - **Pagos**: cuándo y cuánto se paga, lo ya pagado de cada mes y el material entregado con la matrícula.
 - **Avisos en el móvil**: una notificación un día antes de cada clase y otra 2 horas antes («Clase de Piano de Natalia · Mañana a las 17:30»). Si la clase está cambiada, lo dice («Cambiada a mañana a las 17:30»), y el día de pago lleva lo que toca pagar. Si cambias una clase, su aviso cambia solo, aunque no abra la app.
-- **Al terminar la clase**, otro aviso: «Ha terminado la clase de Natalia. Ya puedes ver las nuevas tareas» (y, si has subido algo a su carpeta, «…y el material nuevo en Drive»).
+- **Al terminar la clase**, otro aviso: «Ha terminado la clase. Ya puedes ver las nuevas tareas» (y, si has subido algo a su carpeta, «…y el material nuevo en Drive»).
 - **Las clases anuladas** le salen tachadas, con su motivo (por ejemplo, «Anulada por vacaciones»), y las que tiene para recuperar, con su fecha límite.
 - **Pensada para los dos que la usan en casa**: si paga el padre o la madre, el saludo es para él o ella, con el nombre del alumno/a debajo; los textos de tareas y pagos están en neutro.
 - La primera vez que entra, una **pequeña guía de bienvenida** explica cómo funciona (y está siempre en Ajustes).
