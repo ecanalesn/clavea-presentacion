@@ -94,7 +94,7 @@ Cada alumno/a (o su familia) puede tener **su propia cuenta**: la creas tú desd
 - **Privacidad**: nunca ve los datos de otros alumnos/as ni el motivo de tus días libres (solo «No hay clase»), y al finalizar su curso el acceso se elimina automáticamente.
 
 <p align="center">
-  <img src="capturas/12-aviso.png" width="190" alt="Aviso en el móvil al terminar la clase: ya puedes ver las nuevas tareas y el material nuevo en Drive">
+  <img src="capturas/12-aviso-fin-clase.png" width="190" alt="Aviso en el móvil al terminar la clase: ya puedes ver las nuevas tareas y el material nuevo en Drive">
   <img src="capturas/08-alumno-tareas.png" width="190" alt="Vista de la familia: tareas pendientes e historial">
   <img src="capturas/11-progreso.png" width="190" alt="Gráfica de progreso: tareas superadas y pendientes cada mes">
   <img src="capturas/09-alumno-pagos.png" width="190" alt="Vista de la familia: próximo pago y los de cada mes">
